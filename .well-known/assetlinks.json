@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.gimcheonbugogcho27.bank",
+      "sha256_cert_fingerprints": [
+        "95:A6:21:0C:E4:7E:DF:F4:EF:91:A9:C8:1C:1F:D4:14:69:C5:75:B2:77:A5:2C:8E:28:60:20:7F:68:48:72:A7"
+      ]
+    }
+  }
+]
